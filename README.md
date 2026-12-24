@@ -1,5 +1,7 @@
 # simplyDMS – Downloads
 
+🇩🇪 Deutsch · [🇬🇧 English](README.en.md)
+
 > ⚠️ **Testversion – nicht für den Produktivbetrieb.** simplyDMS ist noch in Entwicklung (Version 0.x).
 > Datenbankstruktur und Funktionen können sich bis zur ersten stabilen Version noch ändern; eine Kasse
 > (KassenSichV/TSE) ist noch nicht enthalten.
